@@ -1,0 +1,137 @@
+.direct-expenses-page { gap: 20px; }
+.direct-search-panel, .direct-people-panel, .direct-transactions-panel { min-width: 0; }
+.direct-search-field {
+  display: flex; align-items: center; gap: 11px; min-height: 48px; padding: 0 14px;
+  border: 1px solid #dfe9e2; border-radius: 11px; background: #fbfdfb; color: #82948a;
+}
+.direct-search-field:focus-within { border-color: #78a58b; box-shadow: 0 0 0 3px rgba(75, 139, 99, .10); }
+.direct-search-field input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: #24433a; font: inherit; font-size: 13px; }
+.direct-search-field input::placeholder { color: #a4b1a9; }
+.direct-search-field button { border: 0; background: transparent; color: #809087; font-size: 22px; cursor: pointer; }
+.direct-search-hint, .direct-search-state { margin: 11px 0 0; color: #8a9a91; font-size: 12px; }
+.direct-search-results { display: grid; gap: 8px; margin-top: 12px; }
+.direct-person-result { display: flex; align-items: center; gap: 12px; padding: 11px 12px; border: 1px solid #e9efeb; border-radius: 11px; background: #fff; }
+.direct-person-result-copy, .direct-person-card-copy { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 4px; }
+.direct-person-result-copy strong, .direct-person-card-copy strong { color: #29473d; font-size: 13px; font-weight: 700; }
+.direct-person-result-copy span, .direct-person-card-copy span { color: #96a49b; font-size: 10px; }
+.direct-person-result .button { white-space: nowrap; }
+.direct-people-list { display: grid; gap: 9px; }
+.direct-person-card { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 12px 13px; border: 1px solid #e9efeb; border-radius: 12px; background: #fff; text-decoration: none; transition: border-color .16s ease, transform .16s ease, box-shadow .16s ease; }
+.direct-person-card:hover { border-color: #c5d9ca; box-shadow: 0 5px 16px rgba(32, 68, 57, .05); transform: translateY(-1px); }
+.direct-person-balance { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; }
+.direct-person-balance strong { font-size: 12px; font-weight: 700; }
+.direct-person-balance span { color: #9aa89f; font-size: 10px; }
+.direct-balance-positive strong { color: #32845c; }
+.direct-balance-negative strong { color: #c06a49; }
+.direct-balance-neutral strong { color: #77887f; }
+.direct-person-arrow { flex: 0 0 auto; color: #a2b0a7; }
+.direct-expense-footnote, .direct-info-note { display: flex; align-items: flex-start; gap: 9px; color: #829188; font-size: 11px; line-height: 1.55; }
+.direct-expense-footnote svg, .direct-info-note svg { flex: 0 0 auto; margin-top: 1px; color: #81a08b; }
+.direct-person-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.direct-balance-hero { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 22px; border: 1px solid #e5eee8; border-radius: 15px; background: #fbfdfb; }
+.direct-balance-hero-positive { border-color: #dcefe3; background: #f7fcf8; }
+.direct-balance-hero-negative { border-color: #f1e4dc; background: #fffaf7; }
+.direct-balance-person { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.direct-balance-person > div { display: flex; flex-direction: column; gap: 4px; }
+.direct-balance-person span { color: #95a39a; font-size: 9px; font-weight: 800; letter-spacing: .8px; }
+.direct-balance-person strong { color: #28463b; font-size: 17px; }
+.direct-balance-person p { margin: 0; color: #60756a; font-size: 12px; }
+.direct-balance-note { color: #77877d; font-size: 11px; }
+.direct-payment-form { display: grid; gap: 14px; }
+.direct-payment-form h2 { margin: 5px 0 0; color: #28463b; font-size: 16px; }
+.direct-payment-form p { margin: 5px 0 0; color: #89978f; font-size: 11px; }
+.direct-payment-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+.direct-payment-amount { display: flex; align-items: center; gap: 8px; min-width: 180px; height: 42px; padding: 0 12px; border: 1px solid #dfe9e2; border-radius: 9px; color: #769080; }
+.direct-payment-amount input { width: 100%; border: 0; outline: 0; color: #29473d; background: transparent; font: inherit; }
+.direct-transaction-list { display: grid; }
+.direct-expense-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 15px; padding: 15px 0; border-bottom: 1px solid #edf1ee; }
+.direct-expense-row:last-child { border-bottom: 0; }
+.direct-expense-row-main { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.direct-expense-row-icon { display: grid; flex: 0 0 36px; width: 36px; height: 36px; place-items: center; border-radius: 10px; background: #f0f6f1; color: #648b70; }
+.direct-expense-row-copy { display: flex; min-width: 0; flex-direction: column; gap: 4px; }
+.direct-expense-row-copy strong { overflow-wrap: anywhere; color: #2d4b3f; font-size: 12px; }
+.direct-expense-row-copy span { color: #8b9a91; font-size: 10px; line-height: 1.4; }
+.direct-expense-row-side { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+.direct-expense-row-side > strong { color: #365849; font-size: 13px; white-space: nowrap; }
+.direct-expense-row-actions { display: flex; gap: 2px; }
+.direct-expense-row-actions .icon-button { color: #82938a; }
+.direct-expense-row-actions .direct-delete-button { color: #bb705a; }
+.direct-expense-row-actions .icon-button:disabled { opacity: .45; }
+.direct-expense-row-inactive { opacity: .66; }
+.direct-split-people { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.direct-split-person { display: flex; align-items: center; gap: 9px; min-width: 0; padding: 11px; border: 1px solid #e7eee9; border-radius: 10px; color: #345647; font-size: 11px; font-weight: 650; }
+.direct-split-validation { margin: -4px 0 0; color: #b16d50; font-size: 11px; }
+.direct-split-validation.valid { color: #44805a; }
+.direct-info-note { padding: 11px 12px; border: 1px solid #e5eee7; border-radius: 9px; background: #f8fbf8; }
+.direct-info-dot { display: grid; flex: 0 0 17px; width: 17px; height: 17px; place-items: center; border: 1px solid #a9b9ad; border-radius: 50%; color: #7c9784; font-size: 10px; font-weight: 700; }
+.status-muted { background: #f0f2f0; color: #7e8982; }
+
+@media (max-width: 700px) {
+  .direct-person-result { flex-wrap: wrap; }
+  .direct-person-result .button { margin-left: auto; }
+  .direct-person-card { gap: 9px; padding: 10px; }
+  .direct-person-balance strong { max-width: 130px; font-size: 10px; }
+  .direct-person-balance span { font-size: 9px; }
+  .direct-balance-hero { align-items: flex-start; flex-direction: column; padding: 16px; }
+  .direct-balance-person strong { font-size: 15px; }
+  .direct-payment-controls { align-items: stretch; flex-direction: column; }
+  .direct-payment-amount { width: 100%; box-sizing: border-box; }
+  .direct-expense-row { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+  .direct-expense-row-main { grid-column: 1 / 2; }
+  .direct-expense-row-side { grid-column: 2 / 3; grid-row: 1; }
+  .direct-expense-row-actions { grid-column: 1 / -1; justify-content: flex-end; }
+  .direct-split-people { grid-template-columns: 1fr; }
+}
+.direct-correct-link { display: inline-flex; align-items: center; padding: 0 8px; color: #507b61; font-size: 10px; font-weight: 700; text-decoration: none; }
+.direct-correct-link:hover { color: #2f6747; text-decoration: underline; }
+@media (max-width: 700px) { .direct-expense-row-actions { align-items: center; } }
+
+.direct-person-result-button { width: 100%; text-align: left; cursor: pointer; font: inherit; }
+.direct-person-result-button:hover { border-color: #b8d2bf; background: #f9fcfa; }
+.direct-add-person-mark { display: grid; width: 26px; height: 26px; place-items: center; border-radius: 50%; background: #edf6ef; color: #3f8058; font-size: 20px; font-weight: 600; }
+.direct-selected-participants { display: grid; gap: 8px; margin-top: 12px; }
+.direct-selected-participant { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 9px 11px; border: 1px solid #e7eee9; border-radius: 10px; color: #345647; font-size: 12px; font-weight: 650; }
+.direct-selected-participant > span { flex: 1; min-width: 0; }
+.direct-selected-participant small { color: #7b9582; font-size: 10px; }
+.direct-split-heading { margin-top: 18px; }
+.direct-ledger-avatar-stack { display: flex; align-items: center; flex: 0 0 auto; padding-left: 5px; }
+.direct-ledger-avatar-stack > * { margin-left: -5px; border: 2px solid #fff; border-radius: 50%; }
+.direct-ledger-extra { display: grid; width: 29px; height: 29px; place-items: center; margin-left: -5px; border: 2px solid #fff; border-radius: 50%; background: #eef4ef; color: #557a61; font-size: 10px; font-weight: 700; }
+.direct-ledger-card .direct-person-card-copy { flex: 1; }
+.direct-ledger-balances-panel, .direct-settlement-suggestions { min-width: 0; }
+.direct-ledger-member-balances { display: grid; gap: 8px; }
+.direct-ledger-member-balance { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid #edf1ee; }
+.direct-ledger-member-balance:last-child { border-bottom: 0; }
+.direct-ledger-member-balance > span:not(.avatar) { flex: 1; min-width: 0; color: #345647; font-size: 12px; font-weight: 650; }
+.direct-ledger-member-balance > .avatar { flex: 0 0 36px; width: 36px; height: 36px; }
+.direct-ledger-member-balance > strong { font-size: 11px; white-space: nowrap; }
+.direct-ledger-member-balance .direct-balance-positive { color: #32845c; }
+.direct-ledger-member-balance .direct-balance-negative { color: #c06a49; }
+.direct-payment-controls .field-label { display: grid; gap: 5px; min-width: 180px; color: #819188; font-size: 11px; }
+.direct-payment-controls .field-label select { min-height: 42px; padding: 0 10px; border: 1px solid #dfe9e2; border-radius: 9px; color: #29473d; background: #fff; font: inherit; }
+@media (max-width: 700px) {
+  .direct-person-card-copy { overflow-wrap: anywhere; }
+  .direct-person-card-copy strong { line-height: 1.4; }
+  .direct-ledger-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "avatars arrow" "copy copy" "balance balance";
+    align-items: center;
+    gap: 9px 10px;
+    padding: 13px;
+  }
+  .direct-ledger-avatar-stack { grid-area: avatars; }
+  .direct-ledger-card > .direct-person-card-copy { grid-area: copy; }
+  .direct-ledger-card > .direct-person-balance { grid-area: balance; align-items: flex-start; text-align: left; }
+  .direct-ledger-card > .direct-person-balance strong { max-width: 100%; font-size: 11px; }
+  .direct-ledger-card > .direct-person-arrow { grid-area: arrow; justify-self: end; }
+  .direct-ledger-member-balance > span:not(.avatar) { overflow-wrap: anywhere; }
+  .direct-ledger-member-balance > strong { flex: 0 0 auto; max-width: 45%; text-align: right; white-space: normal; }
+  .direct-person-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 8px; }
+  .direct-person-actions > .button { width: 100%; min-width: 0; padding-right: 9px; padding-left: 9px; }
+  .page-header-actions:has(.direct-person-actions) { width: 100%; }
+}
+
+@media (max-width: 390px) {
+  .direct-ledger-card { padding: 12px; }
+}

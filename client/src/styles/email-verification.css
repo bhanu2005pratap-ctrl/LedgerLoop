@@ -1,0 +1,180 @@
+.email-verification-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 18px;
+  background: #f4f7f5;
+}
+
+.email-verification-card {
+  width: min(100%, 480px);
+  padding: 36px;
+  background: #fff;
+  border: 1px solid #e4ebe7;
+  border-radius: 20px;
+  box-shadow: 0 22px 70px rgba(21, 55, 44, .08);
+}
+
+.email-verification-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #153d31;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -.5px;
+}
+
+.email-verification-brand strong { color: #238064; }
+.email-brand-mark {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: #fff;
+  background: #176b55;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.email-verification-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  margin: 38px 0 20px;
+  color: #176b55;
+  background: #eaf4ef;
+  border: 1px solid #d7e9df;
+  border-radius: 16px;
+}
+.email-verification-icon-success { color: #18764e; background: #eaf7ef; }
+.email-verification-card h1 { margin: 9px 0 12px; color: #17382e; font-size: clamp(26px, 5vw, 32px); letter-spacing: -1px; }
+.email-verification-description { margin: 0 0 22px; color: #64776f; font-size: 14px; line-height: 1.65; }
+.verification-email-address {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 20px;
+  padding: 13px 14px;
+  border: 1px solid #e4ece7;
+  border-radius: 11px;
+  background: #f8faf9;
+  color: #315d4c;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.verification-resend-form { display: grid; gap: 16px; }
+.email-verification-submit { width: 100%; display: inline-flex; align-items: center; justify-content: center; gap: 9px; }
+.email-verification-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 24px;
+  padding: 13px;
+  border-radius: 10px;
+  background: #f4f8f5;
+  color: #647a70;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.email-verification-note svg { flex: none; color: #43846d; }
+.verification-success-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-bottom: 17px;
+  padding: 12px 13px;
+  color: #216345;
+  background: #edf8f1;
+  border: 1px solid #d7edde;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.verification-success-message svg { flex: none; }
+.verification-dev-link { display: grid; gap: 7px; margin-top: 18px; padding: 13px; background: #fff9e8; border: 1px solid #f0dfaa; border-radius: 10px; font-size: 12px; }
+.verification-dev-link a, .verification-inline-link { color: #176b55; font-weight: 700; }
+.verification-dev-link small { color: #857448; }
+.verification-inline-link { display: flex; align-items: center; gap: 7px; margin-top: 16px; text-decoration: none; font-size: 13px; }
+.email-verification-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 24px; color: #82928a; font-size: 11px; }
+.email-verification-footer a { display: inline-flex; align-items: center; gap: 5px; color: #176b55; font-weight: 700; text-decoration: none; }
+
+@media (max-width: 520px) {
+  .email-verification-card { padding: 27px 22px; border-radius: 16px; }
+}
+
+
+.forgot-password-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -7px;
+  margin-bottom: 3px;
+}
+.forgot-password-row a {
+  color: #176b55;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.forgot-password-row a:hover { text-decoration: underline; }
+.password-reset-card .email-verification-icon { margin-top: 30px; }
+.password-reset-primary-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 18px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: #176b55;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.password-reset-primary-link:hover { background: #125743; }
+
+
+@media (max-width: 640px) {
+  .email-verification-shell {
+    min-height: 100dvh;
+    align-items: start;
+    padding: max(22px, env(safe-area-inset-top)) 13px calc(20px + env(safe-area-inset-bottom));
+  }
+
+  .email-verification-card {
+    width: 100%;
+    max-width: 480px;
+    margin: auto 0;
+    padding: 25px 19px;
+    border-radius: 16px;
+  }
+
+  .email-verification-icon {
+    margin-top: 28px;
+  }
+
+  .email-verification-description {
+    font-size: 13px;
+  }
+
+  .verification-email-address {
+    align-items: flex-start;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    font-size: 12px;
+  }
+
+  .email-verification-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .verification-dev-link {
+    overflow-wrap: anywhere;
+  }
+}

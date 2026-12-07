@@ -1,0 +1,24 @@
+.notifications-page .notification-list { overflow: hidden; padding: 0; }
+.notification-row { display: flex; width: 100%; align-items: flex-start; gap: 14px; border: 0; border-bottom: 1px solid var(--line, #e9efeb); padding: 18px 20px; background: transparent; color: inherit; text-align: left; cursor: pointer; transition: background .18s ease; }
+.notification-row:last-child { border-bottom: 0; }
+.notification-row:hover { background: #f8fbf9; }
+.notification-unread { background: #f4f9f6; }
+.notification-icon { display: grid; flex: 0 0 40px; width: 40px; height: 40px; place-items: center; border-radius: 12px; }
+.notification-invitation-icon { background: #e9f2ed; color: #397b62; }
+.notification-budget-icon { background: #f5f0e5; color: #9a7630; }
+.notification-content { display: grid; min-width: 0; flex: 1; gap: 6px; }
+.notification-heading { display: flex; align-items: center; gap: 9px; color: var(--ink, #233b33); font-size: 13px; line-height: 1.45; }
+.notification-message { color: var(--muted, #71817a); font-size: 12px; line-height: 1.6; }
+.notification-meta { display: flex; flex-wrap: wrap; gap: 11px; color: #8a9991; font-size: 10px; }
+.notification-meta span { color: #5a806d; }
+.notification-unread-dot { flex: 0 0 7px; width: 7px; height: 7px; border-radius: 50%; background: #4e9b7c; }
+.notification-action { align-self: center; color: #397b62; font-size: 11px; font-weight: 700; }
+.notification-bell-button { position: relative; display: inline-grid; width: 36px; height: 36px; place-items: center; border: 1px solid #e8eee9; border-radius: 10px; background: #fff; color: #527b68; cursor: pointer; }
+.notification-bell-button:hover { background: #f4f9f6; }
+.notification-bell-count { position: absolute; top: -6px; right: -6px; min-width: 17px; height: 17px; padding: 0 4px; display: grid; place-items: center; border: 2px solid #fff; border-radius: 99px; background: #c85f56; color: white; font-size: 9px; font-weight: 700; }
+@media (max-width: 720px) {
+  .notification-row { gap: 10px; padding: 15px 13px; }
+  .notification-icon { flex-basis: 36px; width: 36px; height: 36px; }
+  .notification-action { display: none; }
+  .notification-bell-button { width: 34px; height: 34px; }
+}
