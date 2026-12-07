@@ -67,6 +67,19 @@ MongoDB Atlas is a convenient replica-set option. For local MongoDB, configure a
 
    Open `http://localhost:5173`. Vite proxies `/api` to the local API at `http://localhost:5000`.
 
+## Install LedgerLoop like a mobile app
+
+The client is a Progressive Web App (PWA). Users can install it from a supported mobile browser and launch it from a home-screen icon in a standalone window. It does not require Flutter or a separate mobile build.
+
+- Deploy the client to an HTTPS origin. The service worker is enabled in production builds; it is intentionally disabled by Vite during local development.
+- In Android Chrome, open the site and choose **Install app** or **Add to Home screen** from the browser menu.
+- On iPhone or iPad, open the site in Safari, tap **Share**, then **Add to Home Screen**.
+- On desktop, use the browser's install icon or **Install LedgerLoop** menu item when available.
+
+The web app manifest and install icons live in `client/public`. The service worker caches the app shell and static assets for quicker repeat loads and an offline launch shell. It never caches `/api/` responses, so account access and current expense data require a connection to the API.
+
+For Vercel, deploy `client` as the project root with `npm run build` as the build command and `dist` as the output directory. Configure `VITE_API_BASE_URL` to the deployed API base URL ending in `/api/v1`, and configure the server's CORS allowlist for the frontend's HTTPS origin. Keep the API and MongoDB deployed separately. Ensure client-side routes such as `/dashboard` rewrite to `index.html`.
+
 ## Checks
 
 Run the API tests:

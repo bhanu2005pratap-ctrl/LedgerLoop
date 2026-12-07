@@ -13,7 +13,11 @@ const peopleRoutes = require("./routes/peopleRoutes");
 const adminRoutes = require("./routes/adminRoutes");
 const { notFound, errorHandler } = require("./middleware/errorHandler");
 const ApiError = require("./utils/ApiError");
+const mongoose = require("mongoose");
+const connectDB = require("./config/db");
+const { validateEnvironment } = require("./config/validateEnvironment");
 
+validateEnvironment();
 const app = express();
 
 // Set the number of trusted reverse-proxy hops when deployed behind a proxy so
@@ -46,6 +50,37 @@ app.use(express.json({ limit: "1mb" }));
 
 app.get("/api/v1/health", (_req, res) => {
     res.json({ success: true, message: "LedgerLoop API is running." });
+});
+// Serverless MongoDB connection management
+let dbConnectionPromise = null;
+
+mongoose.connection.on("disconnected", () => {
+    dbConnectionPromise = null;
+});
+
+app.use(async (req, res, next) => {
+    // Health check does not need a database connection
+    if (
+        req.path === "/api/v1/health" ||
+        mongoose.connection.readyState === 1
+    ) {
+        return next();
+    }
+
+    try {
+        if (!dbConnectionPromise) {
+            dbConnectionPromise = connectDB().catch((error) => {
+                dbConnectionPromise = null;
+                throw error;
+            });
+        }
+
+        await dbConnectionPromise;
+        next();
+
+    } catch (error) {
+        next(error);
+    }
 });
 
 const authLimiter = rateLimit({
